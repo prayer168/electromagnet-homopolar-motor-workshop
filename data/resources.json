@@ -1,29 +1,19 @@
 {
-  "title": "電磁鐵與單極馬達：從動手實作到科學探究 自學資源",
   "media": [
     {
-      "title": "（範例影音）教學影片標題",
+      "title": "【科學不一樣】電池線圈磁鐵作用，小火車靠磁場前進",
       "type": "video",
-      "url": "https://example.com",
-      "source": "（待補來源機構，例：公視／國教院／科學館）",
-      "grade": "國小高年級教師研習",
+      "url": "https://www.youtube.com/watch?v=hj6LIShk1v4",
+      "source": "TVBS NEWS",
+      "grade": "教師研習／國小高年級教師引導",
       "checkedDate": "2026-12-01"
     },
     {
-      "title": "（範例影音）延伸聆聽／互動網站",
-      "type": "website",
-      "url": "https://example.com",
-      "source": "（待補來源機構）",
-      "grade": "國小高年級教師研習",
-      "checkedDate": "2026-12-01"
-    }
-  ],
-  "resources": [
-    {
-      "name": "（範例資源）資源名稱",
-      "url": "https://example.com",
-      "type": "政府／科學館／研究機構",
-      "grade": "國小高年級教師研習",
+      "title": "靜電居然也能驅動馬達？自己做個靜電產生器挑戰富蘭克林馬達吧！【胡思亂搞】",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=t1VAKQs9wn8&t=219s",
+      "source": "胡子Huzi",
+      "grade": "教師研習／國小高年級教師引導",
       "checkedDate": "2026-12-01"
     }
   ]

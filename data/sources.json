@@ -1,0 +1,110 @@
+[
+  {
+    "id": "S1",
+    "title": "The Strength of an Electromagnet",
+    "publisher": "Science Buddies",
+    "url": "https://www.sciencebuddies.org/science-fair-projects/project-ideas/Elec_p035/electricity-electronics/strength-of-an-electromagnet",
+    "scope": "電流、線圈、鐵芯與迴紋針比較；原文資料不等於本站實測。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S2",
+    "title": "What Factors Affect the Strength of an Electromagnet?",
+    "publisher": "Science Buddies",
+    "url": "https://www.sciencebuddies.org/teacher-resources/lesson-plans/strength-of-electromagnet",
+    "scope": "支持材料、去漆端點與不用時斷電；本站改用同一線圈更換鐵芯作公平比較。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S3",
+    "title": "How to Make a Homopolar Motor",
+    "publisher": "Science Buddies",
+    "url": "https://www.sciencebuddies.org/stem-activities/how-to-make-a-homopolar-motor",
+    "scope": "接點、閉合電路、磁力與短時間操作；強磁鐵夾傷、吞食及植入式醫療裝置限制。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S4",
+    "title": "Make your own electric motor",
+    "publisher": "Australian National University",
+    "url": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/make-your-own-electric-motor",
+    "scope": "交叉核對單極馬達及電流與磁場交互作用。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S5",
+    "title": "Magnetic train",
+    "publisher": "Institute of Physics",
+    "url": "https://spark.iop.org/magnetic-train",
+    "scope": "電流只通過兩端接點間線圈；同名磁極朝向電池兩端；不是懸浮列車。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S6",
+    "title": "How to make your own electric train",
+    "publisher": "Australian National University",
+    "url": "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/how-make-your-own-electric-train",
+    "scope": "交叉核對裸銅線、導電磁鐵、局部通電線圈與電磁力。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "V1",
+    "title": "【科學不一樣】電池線圈磁鐵作用，小火車靠磁場前進",
+    "publisher": "TVBS NEWS",
+    "url": "https://www.youtube.com/watch?v=hj6LIShk1v4",
+    "scope": "使用者指定影片；原站新聞文字交叉確認。影片是現象觀察，並非控制變因的完整研究。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "V1T",
+    "title": "同名新聞文字報導",
+    "publisher": "TVBS",
+    "url": "https://news.tvbs.com.tw/tech/564306",
+    "scope": "2015-01-23報導，2016-07-05更新。只用於核對影片主題；科學原理另據IOP及ANU。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "V2",
+    "title": "靜電居然也能驅動馬達？自己做個靜電產生器挑戰富蘭克林馬達吧！【胡思亂搞】",
+    "publisher": "胡子Huzi",
+    "url": "https://www.youtube.com/watch?v=t1VAKQs9wn8&t=219s",
+    "scope": "2025-03-08；已核對影片標題、作者、說明與3:39起點。無法匯出字幕，未提供逐字引用或宣稱逐段科學核實。研習觀看時由教師記錄實際觀察時間。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S7",
+    "title": "Reproduction of Franklin electrostatic motor",
+    "publisher": "Smithsonian National Museum of American History",
+    "url": "https://americanhistory.si.edu/collections/object/nmah_1448864",
+    "scope": "支持富蘭克林馬達的吸引、電荷轉移、排斥循環；館藏模型與影片裝置不完全相同，不能據此推定每個接點。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S8",
+    "title": "5A50.52 Electrostatic Motor",
+    "publisher": "University of Iowa Physics & Astronomy",
+    "url": "https://instructional-resources.physics.uiowa.edu/5a5052-electrostatic-motor",
+    "scope": "交叉核對靜電場驅動與示範裝置。本研習只觀看影片及操作電腦模型，不教製作高壓設備。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  },
+  {
+    "id": "S9",
+    "title": "Homopolar motor, homopolar generator",
+    "publisher": "UNSW Physclips",
+    "url": "https://www.animations.physics.unsw.edu.au/jw/homopolar.htm",
+    "scope": "教師延伸：單極馬達與發電機的能量轉換；不代表每種馬達均能直接改成可用發電機。",
+    "checked": "2026-12-01",
+    "use": "僅連結及改寫摘要，不重製影片或來源照片"
+  }
+]

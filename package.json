@@ -1,10 +1,15 @@
 {
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "dev": "python -m http.server 8942 --bind 127.0.0.1",
+    "build": "node authoring/build.mjs",
+    "preview": "python -m http.server 8943 --bind 127.0.0.1 --directory dist"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "vite": "^8.0.16"
-  }
+  },
+  "name": "electromagnet-homopolar-motor-workshop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module"
 }
