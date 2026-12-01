@@ -61,8 +61,11 @@ write('docs/facebook-post.md','''# 網站介紹文字（未發布）
 https://prayer168.github.io/electromagnet-homopolar-motor-workshop/
 ''')
 write('data/curriculum.json',json.dumps({'subject':'自然科學','level':'國小高年級教師研習','alignment':'本版以電路、電流磁效應、觀察推論、控制變因、證據與論證作課堂轉化。未宣稱特定課綱代碼逐條對照。','assessment':['閉合電路讀圖','公平比較設計','影片觀察與推論','CER四向度8分','接點診斷6分']},ensure_ascii=False,indent=2))
-content=json.loads((R/'data/content.json').read_text(encoding='utf8'));write('data/content.json',json.dumps({'sections':content},ensure_ascii=False,indent=2))
+content=json.loads((R/'data/content.json').read_text(encoding='utf8'));write('data/content.json',json.dumps(content if 'sections' in content else {'sections':content},ensure_ascii=False,indent=2))
 for f in ['js/app.js','js/navigation.js','js/interactions.js','js/progress.js','js/quiz.js']:write(f,'// 舊scaffold相容入口；正式網站統一由js/workshop.js啟動。\n')
 for f in ['css/style.css','css/animation.css','css/responsive.css']:write(f,'/* 舊scaffold相容檔；正式樣式由workshop.css維護。 */\n')
-with (R/'.gitignore').open('a',encoding='utf8') as f:f.write('\n.build/\n__pycache__/\n')
+ignore=(R/'.gitignore').read_text(encoding='utf8')
+for entry in ['.build/','__pycache__/']:
+ if entry not in ignore.splitlines():ignore+='\n'+entry+'\n'
+write('.gitignore',ignore)
 print('Updated documentation, static build and scaffold compatibility files')
