@@ -1,0 +1,17 @@
+{
+  "title": "電磁鐵與單極馬達：從動手實作到科學探究",
+  "projectName": "electromagnet-homopolar-motor-workshop",
+  "repositoryName": "electromagnet-homopolar-motor-workshop",
+  "level": "國小",
+  "grade": "國小高年級教師研習",
+  "subject": "自然科學",
+  "duration": "120分鐘",
+  "mode": "引導模式",
+  "style": "清爽、自然、教學寫實",
+  "topics": ["電磁鐵公平比較", "單極馬達", "電磁小火車", "富蘭克林靜電馬達", "CER與教學轉化"],
+  "audio": false,
+  "progressTracking": true,
+  "teacherGuide": true,
+  "version": "1.0.0",
+  "githubPages": "https://prayer168.github.io/electromagnet-homopolar-motor-workshop/"
+}
