@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "verified_date": "2026-12-01",
+  "content_commit": "e66daa2e8aabc7495a56a46f8e96e59ce1a78e2b",
+  "workshop_url": "https://prayer168.github.io/electromagnet-homopolar-motor-workshop/",
+  "workshop_pages_run": 46559498344,
+  "workshop_deployment": "success",
+  "portal_commit": "4cf5e210e0256080c84621b65540ca6ca542d483",
+  "portal_pages_run": 46559623857,
+  "portal_category": "教學應用",
+  "portal_entry_verified": true,
+  "tech_doc_teaching_applications": 31,
+  "tech_doc_chart_new_entry_verified": true,
+  "live_slide_content_matches": 36,
+  "live_pdf_zip_social_image_hashes_match": true,
+  "live_player_and_circuit_model_verified": true,
+  "physical_device_and_hardware_tests": "not performed; see docs/test-report.md"
+}

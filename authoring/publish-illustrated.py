@@ -42,6 +42,7 @@ shutil.copy2(R/'authoring/illustrated/actual-prompts.md',R/'downloads/image-gene
 archive='<a href="downloads/image-generation-prompts.md" download><small>IMAGE PROMPTS · v1.1.0</small><b>36頁生圖規格與提示詞</b><span>核定文字、科學關係與驗收項目 ↓</span></a><a href="downloads/workshop-36-svg-v1.pdf" download><small>ARCHIVE · v1.0.0</small><b>原SVG圖解版PDF</b><span>獨立保留，與新版頁碼相同 ↓</span></a><a href="downloads/slides-36-svg-v1.zip" download><small>ARCHIVE · v1.0.0</small><b>原SVG與PNG圖檔</b><span>舊版獨立封存，不混入新版播放 ↓</span></a>'
 if 'IMAGE PROMPTS' not in index:index=index.replace('</div><details class="sources">',archive+'</div><details class="sources">')
 index=re.sub(r'href="(downloads/(?:workshop-36.pdf|slides-36.zip|transcripts.md|prompts.md|teacher-toolkit.md))"',r'href="\1?v=1.1.0"',index)
+index=index.replace('ARCHIVE · v1.1.0','ARCHIVE · v1.0.0')
 write('index.html',index)
 css=(R/'css/workshop.css').read_text(encoding='utf8');css=css if 'Full generated cover' in css else css+'\n/* Full generated cover and slides must remain uncropped. */\n.hero-art img{aspect-ratio:16/9;object-fit:contain}#slide-image{object-fit:contain}\n';write('css/workshop.css',css)
 for p in ['project.config.json','package.json']:
