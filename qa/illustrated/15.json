@@ -1,0 +1,15 @@
+{
+  "page": 15,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "de422a9a23809686aae0f2b05a2203e32ec8144b079c602e5829b1555999678e",
+  "file": "assets/illustrated/15.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "P13證據範圍及三次比較正確；P14/P15主圖與放大圖均確認A接電池正端、B接磁鐵側面且磁鐵接電池負端，沒有銅線接電池外殼，未指定未知旋轉方向。"
+}

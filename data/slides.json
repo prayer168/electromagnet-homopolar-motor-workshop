@@ -7,9 +7,10 @@
     "copy": [
       "從動手實作，到科學探究",
       "120分鐘教師研習",
-      "電磁鐵 × 單極馬達 × 兩支影片"
+      "電磁鐵 × 單極馬達 × 兩支影片",
+      "南科實中國小部 陳賢宗／黑熊老師"
     ],
-    "body": "從動手實作，到科學探究。120分鐘教師研習。電磁鐵 × 單極馬達 × 兩支影片",
+    "body": "從動手實作，到科學探究。120分鐘教師研習。電磁鐵 × 單極馬達 × 兩支影片。南科實中國小部 陳賢宗／黑熊老師",
     "notes": "先請教師說明「成功轉動」與「提出可信解釋」有何不同。本站裝置圖為教學示意，未經實體裝置測試。",
     "sources": [
       "S1",
@@ -18,8 +19,9 @@
       "V2"
     ],
     "worksheet": "A",
-    "image": "assets/slides/01.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/01.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 2,
@@ -39,8 +41,9 @@
       "S3"
     ],
     "worksheet": "A",
-    "image": "assets/slides/02.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/02.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 3,
@@ -62,8 +65,9 @@
       "V2"
     ],
     "worksheet": "A",
-    "image": "assets/slides/03.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/03.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 4,
@@ -85,8 +89,9 @@
       "S8"
     ],
     "worksheet": "A",
-    "image": "assets/slides/04.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/04.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 5,
@@ -108,8 +113,9 @@
       "S7"
     ],
     "worksheet": "A",
-    "image": "assets/slides/05.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/05.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 6,
@@ -128,8 +134,9 @@
       "S2"
     ],
     "worksheet": "B",
-    "image": "assets/slides/06.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/06.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 7,
@@ -149,8 +156,9 @@
       "S2"
     ],
     "worksheet": "B",
-    "image": "assets/slides/07.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/07.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 8,
@@ -170,8 +178,9 @@
       "S4"
     ],
     "worksheet": "B",
-    "image": "assets/slides/08.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/08.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 9,
@@ -191,8 +200,9 @@
       "S2"
     ],
     "worksheet": "B",
-    "image": "assets/slides/09.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/09.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 10,
@@ -212,8 +222,9 @@
       "S2"
     ],
     "worksheet": "B",
-    "image": "assets/slides/10.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/10.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 11,
@@ -232,8 +243,9 @@
       "S2"
     ],
     "worksheet": "B",
-    "image": "assets/slides/11.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/11.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 12,
@@ -252,8 +264,9 @@
       "S1"
     ],
     "worksheet": "B",
-    "image": "assets/slides/12.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/12.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 13,
@@ -273,8 +286,9 @@
       "S2"
     ],
     "worksheet": "B",
-    "image": "assets/slides/13.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/13.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 14,
@@ -294,8 +308,9 @@
       "S4"
     ],
     "worksheet": "C",
-    "image": "assets/slides/14.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/14.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 15,
@@ -314,8 +329,9 @@
       "S3"
     ],
     "worksheet": "C",
-    "image": "assets/slides/15.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/15.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 16,
@@ -335,8 +351,9 @@
       "S4"
     ],
     "worksheet": "C",
-    "image": "assets/slides/16.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/16.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 17,
@@ -356,8 +373,9 @@
       "S4"
     ],
     "worksheet": "C",
-    "image": "assets/slides/17.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/17.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 18,
@@ -376,8 +394,9 @@
       "S3"
     ],
     "worksheet": "C",
-    "image": "assets/slides/18.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/18.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 19,
@@ -397,8 +416,9 @@
       "S4"
     ],
     "worksheet": "C",
-    "image": "assets/slides/19.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/19.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 20,
@@ -420,8 +440,9 @@
       "S6"
     ],
     "worksheet": "D",
-    "image": "assets/slides/20.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/20.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 21,
@@ -441,8 +462,9 @@
       "S6"
     ],
     "worksheet": "D",
-    "image": "assets/slides/21.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/21.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 22,
@@ -462,8 +484,9 @@
       "S6"
     ],
     "worksheet": "D",
-    "image": "assets/slides/22.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/22.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 23,
@@ -483,8 +506,9 @@
       "S6"
     ],
     "worksheet": "D",
-    "image": "assets/slides/23.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/23.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 24,
@@ -504,8 +528,9 @@
       "V2"
     ],
     "worksheet": "D",
-    "image": "assets/slides/24.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/24.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 25,
@@ -526,8 +551,9 @@
       "S8"
     ],
     "worksheet": "E",
-    "image": "assets/slides/25.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/25.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 26,
@@ -547,8 +573,9 @@
       "S8"
     ],
     "worksheet": "E",
-    "image": "assets/slides/26.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/26.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 27,
@@ -568,8 +595,9 @@
       "S8"
     ],
     "worksheet": "E",
-    "image": "assets/slides/27.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/27.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 28,
@@ -590,8 +618,9 @@
       "S7"
     ],
     "worksheet": "E",
-    "image": "assets/slides/28.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/28.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 29,
@@ -611,8 +640,9 @@
       "S3"
     ],
     "worksheet": "F",
-    "image": "assets/slides/29.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/29.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 30,
@@ -634,8 +664,9 @@
       "S7"
     ],
     "worksheet": "F",
-    "image": "assets/slides/30.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/30.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 31,
@@ -656,8 +687,9 @@
       "S3"
     ],
     "worksheet": "F",
-    "image": "assets/slides/31.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/31.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 32,
@@ -676,8 +708,9 @@
       "S3"
     ],
     "worksheet": "F",
-    "image": "assets/slides/32.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/32.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 33,
@@ -697,8 +730,9 @@
       "S3"
     ],
     "worksheet": "F",
-    "image": "assets/slides/33.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/33.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 34,
@@ -719,8 +753,9 @@
       "S3"
     ],
     "worksheet": "F",
-    "image": "assets/slides/34.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/34.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 35,
@@ -740,8 +775,9 @@
       "S3"
     ],
     "worksheet": "F",
-    "image": "assets/slides/35.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/35.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   },
   {
     "page": 36,
@@ -755,7 +791,7 @@
       "兩支原影片與科學來源連結"
     ],
     "body": "36頁同頁序簡報與講師備忘。A–F學習單與原始紀錄表。可複製提示詞與評量規準。兩支原影片與科學來源連結",
-    "notes": "所有紙本、網站與簡報共用v1.0.0、P01–P36；來源查核日2026-12-01。SVG科學圖解為自製；影片僅連結及按需嵌入，未重製。",
+    "notes": "所有紙本、網站與簡報共用v1.1.0、P01–P36；來源查核日2026-12-01。正式投影片由內建生圖工具逐頁製作並經核對；影片僅連結及按需嵌入，未重製。",
     "sources": [
       "S1",
       "S3",
@@ -765,7 +801,8 @@
       "V2"
     ],
     "worksheet": "F",
-    "image": "assets/slides/36.svg",
-    "version": "1.0.0"
+    "image": "assets/illustrated/36.webp",
+    "version": "1.1.0",
+    "image_generation": "Codex built-in image_gen; internal model version not disclosed"
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "page": 6,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "cdeba1a5d566056136510fd8bb8b4126359c459939fe125444136e365d3057f4",
+  "file": "assets/illustrated/06.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "逐字核對完成。P02移除未閉合卻發亮的燈泡，改成斷開材料辨識；P03六段時間10+25+30+20+25+10=120正確；P04安全文字及斷電狀態正確；P06閉合電路箭頭由正到負、開路無箭頭；P08保留空白指南針紀錄，未虛構N/S或偏轉角。"
+}

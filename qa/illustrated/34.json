@@ -1,0 +1,15 @@
+{
+  "page": 34,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "2b2ba5689a7a00f003568c2f489103db6e4d2cccff503759c5f66c1bd8266eb8",
+  "file": "assets/illustrated/34.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+}

@@ -1,0 +1,88 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-01",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "revisions": [
+    {
+      "page": 1,
+      "correction": "移除不必要小圖與備忘，補正式講師欄",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 2,
+      "correction": "移除開路亮燈錯誤",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 5,
+      "correction": "重繪四裝置，修正單極馬達接點",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 11,
+      "correction": "單AA、空芯比較、鐵芯同軸",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 16,
+      "correction": "局部受力正確，移除錯誤場線",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 17,
+      "correction": "抽象原向反向標籤，非空間向量圖",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 18,
+      "correction": "由一般線圈馬達改回單極馬達",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 19,
+      "correction": "移除電池座，負端直觸磁鐵",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 21,
+      "correction": "移除不存在的外部短路線",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 22,
+      "correction": "移除電池座，同名極朝內",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 26,
+      "correction": "移除對稱轉子轉矩誤示，改為帶電物受力",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 29,
+      "correction": "修訂模型圖留白，避免預填答案",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 32,
+      "correction": "直立單極馬達、缺少下端接點",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 33,
+      "correction": "開路燈泡不發光",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 35,
+      "correction": "交付機制圖留白，不預填答案",
+      "status": "corrected and reviewed"
+    },
+    {
+      "page": 36,
+      "correction": "移除微型錯誤電路與假影片畫面",
+      "status": "corrected and reviewed"
+    }
+  ]
+}

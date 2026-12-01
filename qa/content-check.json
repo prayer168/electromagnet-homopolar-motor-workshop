@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "slides": 36,
   "worksheets": 6,
   "fields": 23,
   "prompts": 8,
   "quiz_questions": 12,
   "pdf_pages": 36,
-  "zip_images": 72,
+  "zip_png_images": 36,
   "all_passed": true
 }

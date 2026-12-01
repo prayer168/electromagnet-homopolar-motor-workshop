@@ -1,0 +1,15 @@
+{
+  "page": 17,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "909bb466de31973857a94b75766a09418d747775f32b6a9f7cc401c1bf62aaee",
+  "file": "assets/illustrated/17.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "改用原向／反向狀態標籤，移除相互平行I/B空間向量與未指定順時針箭頭；加註非空間向量圖。四種反轉關係正確。"
+}

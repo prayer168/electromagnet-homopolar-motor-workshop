@@ -1,0 +1,15 @@
+{
+  "page": 9,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "6b982bf750076b47ce6dc0cea75fc856d29fa55c68e646aff9c4ce374caaa3e9",
+  "file": "assets/illustrated/09.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "P05已重繪小火車為電池加兩端磁鐵置於線圈內，並修正單極馬達底線接磁鐵側面；P09有鐵芯與空心線圈對照正確；P10變因與同一線圈有無鐵芯一致；P12四欄兩條件、六格待實測，無新增結果。"
+}

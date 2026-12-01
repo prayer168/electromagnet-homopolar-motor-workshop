@@ -8,10 +8,16 @@
   "duration": "120分鐘",
   "mode": "引導模式",
   "style": "清爽、自然、教學寫實",
-  "topics": ["電磁鐵公平比較", "單極馬達", "電磁小火車", "富蘭克林靜電馬達", "CER與教學轉化"],
+  "topics": [
+    "電磁鐵公平比較",
+    "單極馬達",
+    "電磁小火車",
+    "富蘭克林靜電馬達",
+    "CER與教學轉化"
+  ],
   "audio": false,
   "progressTracking": true,
   "teacherGuide": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "githubPages": "https://prayer168.github.io/electromagnet-homopolar-motor-workshop/"
 }

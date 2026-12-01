@@ -1,0 +1,15 @@
+{
+  "page": 36,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "25f73ee78cbf7d1a1cb64fa5b8f782de0fc2bf015b80f234e768a317688564ec",
+  "file": "assets/illustrated/36.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "資源總覽已目視核對，移除不正確微型電路與虛構影片截圖，保留A-F、36頁、兩支影片與資源連結圖示。"
+}

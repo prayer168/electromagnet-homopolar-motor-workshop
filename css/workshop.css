@@ -5,3 +5,6 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media print{header,nav,.no-print,#toast,button{display:none!important}body{background:white}section{break-inside:avoid}h2{break-after:avoid}.print-field{min-height:65px}a{color:inherit;text-decoration:none}.worksheet-page main{margin:0;padding:0}.worksheet-page section{break-before:page}.worksheet-page section:first-child{break-before:auto}@page{size:A4;margin:16mm}}
 
+
+/* Full generated cover and slides must remain uncropped. */
+.hero-art img{aspect-ratio:16/9;object-fit:contain}#slide-image{object-fit:contain}

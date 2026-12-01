@@ -1,0 +1,15 @@
+{
+  "page": 1,
+  "status": "reviewed",
+  "tool": "Codex built-in image_gen",
+  "internal_model_version": "not disclosed",
+  "size": [
+    1672,
+    941
+  ],
+  "sha256": "c9e1c45b342006f9b0162245a491a1ab99a1ea19798df9e810b2ebc35bd90881",
+  "file": "assets/illustrated/01.png",
+  "review_date": "2026-12-01",
+  "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+  "review_note": "代表樣張已核對。P01移除多餘小圖與講師備忘；P16重繪移除錯誤場線插圖，I向右/B出紙面/F向下正確；P07底部三句來自既有核定講師備忘，核定上屏。P25保留3分39秒、概念示意與原作者；P30空白CER支架無捏造學生結果。"
+}

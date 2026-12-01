@@ -1,43 +1,548 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "slides": 36,
   "pdf_pages": 36,
-  "files": {
-    "assets/slides/01.svg": "be05d6c072f5c45993100204c96ff589bb4aa29ee455ae38f0e63ddd78298b65",
-    "assets/slides/02.svg": "2d73232f4e7ad564e93b054ab3e38040eac8a444a6d0b5f50f493e0abb5f857e",
-    "assets/slides/03.svg": "eb95fea9b858a305fc88ac54d14b1e715c907c67ac5cfd54d939ec24354f7e5d",
-    "assets/slides/04.svg": "9fe407098fb14edfed9bddcce30dad9c4e8515570c4dea0c54d6d71e129ca820",
-    "assets/slides/05.svg": "314e4c8a70184d70d4123f7e89c54f46960fc38e6863843f90606850143a82f1",
-    "assets/slides/06.svg": "3ce8a459336fc888c6c6536cd19d504c4bbfddaa538d129f625f3f8a97c68dca",
-    "assets/slides/07.svg": "fd3d7bfa9135f2be51e7beab660d8159bb49c26587d9421507967852ae7b7182",
-    "assets/slides/08.svg": "529f9a0e371daf0fb60f77222e41884494eab084881a4f47f53f94eedfbf73fe",
-    "assets/slides/09.svg": "376dc23eb36fbd5d0cfcc254f9eb33275f26081223c9dc0862952d1a982d5443",
-    "assets/slides/10.svg": "089219d1da5b15a7c80c1a9eae74374595a005b266bf4bc2e6509b8c8b25734f",
-    "assets/slides/11.svg": "5374b54e8a101b73f2239847c1e8d76644a1f32c1136954feb10578af9094068",
-    "assets/slides/12.svg": "01ec12a6e478a1fcfba17934beb6c6417e1693f1e4e6a97341c49da8abede5b4",
-    "assets/slides/13.svg": "32eafbc8b78db4c50aa8b77198e10e9fdfe8df72498c1ec1fab1f10a928b52c0",
-    "assets/slides/14.svg": "85bbda04c663df86c1fc202b75bf37f620b40aabea6e3a5041ea9eacf9852d81",
-    "assets/slides/15.svg": "4a12f21857780c4b6a4d09cb24a73cbe4dfb69bd5663351373f1159e8a2d571f",
-    "assets/slides/16.svg": "1982e0062edd06c8e47857bc21216f4a3edaa1c22cb51e41c8aed93946823add",
-    "assets/slides/17.svg": "90b3942a9080987740eab125220a923a95d7d77a33928f134f2ff9363180d02a",
-    "assets/slides/18.svg": "e8990269c47eb459b87d690ee596cb559ffedb3cba7fd17afe72c531425efee2",
-    "assets/slides/19.svg": "4599f6e15fee9be73e33f044ae14832c0565b396410d4012ba6bd62cf3dc032c",
-    "assets/slides/20.svg": "489cf53e92684021c4dfa2e5ee1f4a809188a442394909a64440fb6ed8a4fe05",
-    "assets/slides/21.svg": "71c0c2fea8b585d1bdddb06ce5ec7d293b7c46d9bda9e6e164d57c7fc059222b",
-    "assets/slides/22.svg": "412af98252af318c4aebbb77424760fea0429d16f894126c5ad84cebcab04827",
-    "assets/slides/23.svg": "19cc9ed67c0f4cfd05cadaa23b04af58d481bbadfebf8c9193cd4646382f92e4",
-    "assets/slides/24.svg": "f7d96653dfc65ca7108e54c4855c5a9d0bb67ce14efd76fd8af73c01f52df60c",
-    "assets/slides/25.svg": "01389cd985a0dc3cbd651f752bcfb1fdeb138af296b59d3a5ecdc9268a88686f",
-    "assets/slides/26.svg": "0eacaa515007c27d6095fd3975f5c411971201988a2dea4d127725c9ed7b2c5b",
-    "assets/slides/27.svg": "c8c69e8541707136ec20030fa27b6c318d689d5737fda2d99cab974d2c88c730",
-    "assets/slides/28.svg": "2bd622d0e48d6d019af47843e507ab6f7ca1fccfd245aa1e99d77231ff92612a",
-    "assets/slides/29.svg": "67078a8c0ba3814437bc19c5f1fa4bfcddc05c7715efb2a15201247057d99814",
-    "assets/slides/30.svg": "5431d2c34e082e85a9b32c229de4b9c872349ec64bcc1c352ff36639acc2e770",
-    "assets/slides/31.svg": "489188f3f7fea45ea78d82906ec6de0bd1af5a4dff635cd20a7f3f4102c6f1ec",
-    "assets/slides/32.svg": "fe0eb0fb487eb6e40646faa7c121a9c2ae6a16669a41a83fbef7549963981590",
-    "assets/slides/33.svg": "6df8ed18fd07fc47f4e5c943bbdcda2acd0006af032d88a131c727a8ae6648aa",
-    "assets/slides/34.svg": "df2fc873c751df266854b590656ad9114688d825b50735ac163ad653ebffbf36",
-    "assets/slides/35.svg": "a04227a76cba771f8118788ffa3c2d40635dbe0c95bc02dfe08ae2855c281dda",
-    "assets/slides/36.svg": "44e06037c3fe24913fc51b936c589828e63b835bd0a34724ff771967f5476941"
-  }
+  "generation": "Codex built-in image_gen; internal model version not disclosed",
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "c9e1c45b342006f9b0162245a491a1ab99a1ea19798df9e810b2ebc35bd90881",
+      "file": "assets/illustrated/01.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "代表樣張已核對。P01移除多餘小圖與講師備忘；P16重繪移除錯誤場線插圖，I向右/B出紙面/F向下正確；P07底部三句來自既有核定講師備忘，核定上屏。P25保留3分39秒、概念示意與原作者；P30空白CER支架無捏造學生結果。"
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "dc57ed8687d7b2ea421a168b204dc14ab7a59e868543189fa9de60928f08e20c",
+      "file": "assets/illustrated/02.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐字核對完成。P02移除未閉合卻發亮的燈泡，改成斷開材料辨識；P03六段時間10+25+30+20+25+10=120正確；P04安全文字及斷電狀態正確；P06閉合電路箭頭由正到負、開路無箭頭；P08保留空白指南針紀錄，未虛構N/S或偏轉角。"
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "0a479c6b831e4b814c8a704e76905f84a4c60aba20647e7820275716367aad52",
+      "file": "assets/illustrated/03.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐字核對完成。P02移除未閉合卻發亮的燈泡，改成斷開材料辨識；P03六段時間10+25+30+20+25+10=120正確；P04安全文字及斷電狀態正確；P06閉合電路箭頭由正到負、開路無箭頭；P08保留空白指南針紀錄，未虛構N/S或偏轉角。"
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "fbd3fe2b8db2bb343da694a9d2296184c9ba5eeda23a812274afbc340f9bfa8c",
+      "file": "assets/illustrated/04.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐字核對完成。P02移除未閉合卻發亮的燈泡，改成斷開材料辨識；P03六段時間10+25+30+20+25+10=120正確；P04安全文字及斷電狀態正確；P06閉合電路箭頭由正到負、開路無箭頭；P08保留空白指南針紀錄，未虛構N/S或偏轉角。"
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1671,
+        941
+      ],
+      "sha256": "e13a3e78ab98c2e684f0c32cea16f65620995aa18f11fc0135f23c9f78b94d0a",
+      "file": "assets/illustrated/05.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P05已重繪小火車為電池加兩端磁鐵置於線圈內，並修正單極馬達底線接磁鐵側面；P09有鐵芯與空心線圈對照正確；P10變因與同一線圈有無鐵芯一致；P12四欄兩條件、六格待實測，無新增結果。"
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "cdeba1a5d566056136510fd8bb8b4126359c459939fe125444136e365d3057f4",
+      "file": "assets/illustrated/06.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐字核對完成。P02移除未閉合卻發亮的燈泡，改成斷開材料辨識；P03六段時間10+25+30+20+25+10=120正確；P04安全文字及斷電狀態正確；P06閉合電路箭頭由正到負、開路無箭頭；P08保留空白指南針紀錄，未虛構N/S或偏轉角。"
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "9dd2aebf87d46aa2a3529e35b8cd1de73e71ba1c802935f0ca6ee0324b470c8e",
+      "file": "assets/illustrated/07.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "代表樣張已核對。P01移除多餘小圖與講師備忘；P16重繪移除錯誤場線插圖，I向右/B出紙面/F向下正確；P07底部三句來自既有核定講師備忘，核定上屏。P25保留3分39秒、概念示意與原作者；P30空白CER支架無捏造學生結果。"
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "f002ac7eed38af32a1204f3a64762532d82f5393745a7a5f2cb5cdd9b63db638",
+      "file": "assets/illustrated/08.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐字核對完成。P02移除未閉合卻發亮的燈泡，改成斷開材料辨識；P03六段時間10+25+30+20+25+10=120正確；P04安全文字及斷電狀態正確；P06閉合電路箭頭由正到負、開路無箭頭；P08保留空白指南針紀錄，未虛構N/S或偏轉角。"
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "6b982bf750076b47ce6dc0cea75fc856d29fa55c68e646aff9c4ce374caaa3e9",
+      "file": "assets/illustrated/09.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P05已重繪小火車為電池加兩端磁鐵置於線圈內，並修正單極馬達底線接磁鐵側面；P09有鐵芯與空心線圈對照正確；P10變因與同一線圈有無鐵芯一致；P12四欄兩條件、六格待實測，無新增結果。"
+    },
+    {
+      "page": 10,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "de2b37925b9094c5872dde8fbe3f4af9358dd09bb211cce45f1a54eec2b1d92d",
+      "file": "assets/illustrated/10.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P05已重繪小火車為電池加兩端磁鐵置於線圈內，並修正單極馬達底線接磁鐵側面；P09有鐵芯與空心線圈對照正確；P10變因與同一線圈有無鐵芯一致；P12四欄兩條件、六格待實測，無新增結果。"
+    },
+    {
+      "page": 11,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1671,
+        941
+      ],
+      "sha256": "8bce0ea52b76f540d51d01f93fc75bb871fac07772fa85d642c85ef59cd8a293",
+      "file": "assets/illustrated/11.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 12,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "a8dba91c067ef7d4ceebaeb3e60eb1a4e3451cf7756a3de735f958adb9a521f2",
+      "file": "assets/illustrated/12.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P05已重繪小火車為電池加兩端磁鐵置於線圈內，並修正單極馬達底線接磁鐵側面；P09有鐵芯與空心線圈對照正確；P10變因與同一線圈有無鐵芯一致；P12四欄兩條件、六格待實測，無新增結果。"
+    },
+    {
+      "page": 13,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "3d0a328a0f51f373f5c7ac5957ae0e4d73c64fcdd8590478d3c9cf2e06a28d18",
+      "file": "assets/illustrated/13.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P13證據範圍及三次比較正確；P14/P15主圖與放大圖均確認A接電池正端、B接磁鐵側面且磁鐵接電池負端，沒有銅線接電池外殼，未指定未知旋轉方向。"
+    },
+    {
+      "page": 14,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b6b3d34519924e852a0313a664318aeab7573a572b198b49cf1a28c42a5c1a95",
+      "file": "assets/illustrated/14.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P13證據範圍及三次比較正確；P14/P15主圖與放大圖均確認A接電池正端、B接磁鐵側面且磁鐵接電池負端，沒有銅線接電池外殼，未指定未知旋轉方向。"
+    },
+    {
+      "page": 15,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "de422a9a23809686aae0f2b05a2203e32ec8144b079c602e5829b1555999678e",
+      "file": "assets/illustrated/15.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "P13證據範圍及三次比較正確；P14/P15主圖與放大圖均確認A接電池正端、B接磁鐵側面且磁鐵接電池負端，沒有銅線接電池外殼，未指定未知旋轉方向。"
+    },
+    {
+      "page": 16,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "b293a50504c6ddb102da345174772d1ced661709aa5cb275c80f02260c4fb7fb",
+      "file": "assets/illustrated/16.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "代表樣張已核對。P01移除多餘小圖與講師備忘；P16重繪移除錯誤場線插圖，I向右/B出紙面/F向下正確；P07底部三句來自既有核定講師備忘，核定上屏。P25保留3分39秒、概念示意與原作者；P30空白CER支架無捏造學生結果。"
+    },
+    {
+      "page": 17,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "909bb466de31973857a94b75766a09418d747775f32b6a9f7cc401c1bf62aaee",
+      "file": "assets/illustrated/17.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "改用原向／反向狀態標籤，移除相互平行I/B空間向量與未指定順時針箭頭；加註非空間向量圖。四種反轉關係正確。"
+    },
+    {
+      "page": 18,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "728e041b9ef8c9472506791ec94186b20139a8a3761e6526fa4e10a03837b116",
+      "file": "assets/illustrated/18.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 19,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "a5a7c3f5256f2e0b07b4c52e0e7d09029620fd2c91e8a4748195adfdc0d0e4d0",
+      "file": "assets/illustrated/19.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 20,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1aa9a8b4a47d1e138099bfa32e98aca0b16963bd2dde5965ac23c6a6b9a29da2",
+      "file": "assets/illustrated/20.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 21,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "370e3b1bded67d20df6e74e7b9185d7156e7f4ce048f09b58d2aab5f5967d13d",
+      "file": "assets/illustrated/21.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 22,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "216b3c69e2a8b0c7900e656a59c05f42f26141b8483daf4a6ae60615fba91b34",
+      "file": "assets/illustrated/22.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 23,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "baa25f6d9686c5b6d16382585e31b39cf4658f46b4b65b74dc8e0b8caf08428b",
+      "file": "assets/illustrated/23.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 24,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "70413a18ec1905d7fbf2d6df33c486767dfa7b218e67848c9619fb01bb95a538",
+      "file": "assets/illustrated/24.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 25,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "ce7a1d32e1a6cb8d6031dc46a647e3b9b44aea5127ac0f9286a58cae5cd708ee",
+      "file": "assets/illustrated/25.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "代表樣張已核對。P01移除多餘小圖與講師備忘；P16重繪移除錯誤場線插圖，I向右/B出紙面/F向下正確；P07底部三句來自既有核定講師備忘，核定上屏。P25保留3分39秒、概念示意與原作者；P30空白CER支架無捏造學生結果。"
+    },
+    {
+      "page": 26,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "7699f11245aeba6f4da4ce8f411df5e76fa6f6c8b2c92a54d7b6f2795aadf0bd",
+      "file": "assets/illustrated/26.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 27,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1943947281db9ea5ec84c1381f7325aab97ffb28b82bfad857cfe8e2cb10e66a",
+      "file": "assets/illustrated/27.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 28,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "dac7d9c401a3138e4eab8d425717e5406735a603c8069d7be743d65c75c065be",
+      "file": "assets/illustrated/28.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 29,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "3449edca2acd415ed5604df5f2d9e4e39c44723e8af5c58593eac7cc587964d6",
+      "file": "assets/illustrated/29.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 30,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "d9a687efa36d99f97d06469b1b2becc23dcd4bfddb99658635ee657b07015fd3",
+      "file": "assets/illustrated/30.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "代表樣張已核對。P01移除多餘小圖與講師備忘；P16重繪移除錯誤場線插圖，I向右/B出紙面/F向下正確；P07底部三句來自既有核定講師備忘，核定上屏。P25保留3分39秒、概念示意與原作者；P30空白CER支架無捏造學生結果。"
+    },
+    {
+      "page": 31,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "8ecdc6f2741502f7668dcefff13a372d166def7ec1e4a4cd8b67ea587e211b64",
+      "file": "assets/illustrated/31.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 32,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "0ffbd9537983527addbc02c321ea945d19ca717d860ab66bbc931bf9c925a0ef",
+      "file": "assets/illustrated/32.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 33,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "1a37297585f2bc2df807e375cd07fea8e3c731bc7c08cbf94f12f005f0420ac7",
+      "file": "assets/illustrated/33.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 34,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "2b2ba5689a7a00f003568c2f489103db6e4d2cccff503759c5f66c1bd8266eb8",
+      "file": "assets/illustrated/34.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 35,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "64038c2a70dffd5cf02aa46e5c6375b5a5436fd5d671eb622523a9cc7ea4cd65",
+      "file": "assets/illustrated/35.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "逐頁目視核對完成：單顆AA規格、單極馬達正端與磁鐵側面接點、電磁小火車局部線圈及同名磁極朝內、靜電吸引轉移排斥、空白紀錄、CER8分與40分鐘流程均核對。修訂已移除一般馬達誤圖、外部短路導線、電池座、無依據旋轉示意、開路燈泡發光與預填模型。P17為反轉狀態比較符號，不是空間向量圖。"
+    },
+    {
+      "page": 36,
+      "status": "reviewed",
+      "tool": "Codex built-in image_gen",
+      "internal_model_version": "not disclosed",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "25f73ee78cbf7d1a1cb64fa5b8f782de0fc2bf015b80f234e768a317688564ec",
+      "file": "assets/illustrated/36.png",
+      "review_date": "2026-12-01",
+      "review_method": "逐頁目視核對核定文字、單位、材料接點、方向、資料與頁碼",
+      "review_note": "資源總覽已目視核對，移除不正確微型電路與虛構影片截圖，保留A-F、36頁、兩支影片與資源連結圖示。"
+    }
+  ]
 }
